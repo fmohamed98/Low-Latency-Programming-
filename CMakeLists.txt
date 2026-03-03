@@ -14,5 +14,5 @@ target_include_directories(LowLatencyCpp PRIVATE include)
 
 # Enable warnings (important for clean code)
 if (CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
-    target_compile_options(LowLatencyCpp PRIVATE -Wall -Wextra -Wpedantic)
+    target_compile_options(LowLatencyCpp PRIVATE -Wall -Wextra -Wpedantic -O2)
 endif()
